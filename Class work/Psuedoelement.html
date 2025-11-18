@@ -1,0 +1,42 @@
++<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul{
+            list-style: none;
+        }
+        ul li::first-letter{
+            background-color: red;
+        }
+        p::selection{
+            background-color: aqua;
+        }
+        p::first-line{
+            background-color: brown;
+        }
+        ul li::after{
+            content: 'a';
+        }
+        ul li::before{
+            content: 'm';
+        }
+        .p{
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li>one</li>
+        <li>two</li>
+        <li>three</li>
+        <li>four</li>
+        <li>five</li>
+    </ul>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repudiandae quibusdam quis cupiditate perferendis neque fugit aspernatur vero sequi sapiente ut, nihil maiores molestiae eius ratione voluptates repellendus unde aut! Quia.</p>
+    <p class="p">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis similique assumenda accusantium repellendus tempora perferendis voluptatibus ipsam sit voluptatem facere. Tempora ea vero aliquam laudantium nulla modi impedit eveniet voluptatibus?</p>
+</body>
+</html>

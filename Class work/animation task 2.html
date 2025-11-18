@@ -1,0 +1,60 @@
++<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            height: 200px;
+            width: 200px;
+            animation: ab 4s infinite alternate-reverse;
+            margin-top: 200px;
+        
+        }
+        @keyframes ab{
+            0%{
+                background-color: blue;
+                box-shadow: 0 0 20px blue;
+        
+            }
+            25%{
+                background-color: aqua;
+                border-radius: 30px;
+                margin-left: 600px;
+                margin-top: 430px;
+                box-shadow: 0 0 20px aqua;
+                transform: scalex(2);
+            }
+            50%{
+                background-color: red;
+                border-radius: 50px;
+                margin-left: 1150px;
+                box-shadow: 0 0 20px red;
+                margin-top: 200px;
+                transform: scaley(2);
+
+            }
+            75%{
+                background-color: crimson;
+                border-radius: 75px;
+                margin-left: 500px;
+                margin-top: 0px;
+                box-shadow: 0 0 20px crimson;
+                transform: scale(1.7);
+            }
+            100%{
+                background-color: darkmagenta;
+                border-radius: 100px;
+                margin-right: 600px;
+                box-shadow: 0 0 20px darkmagenta;
+
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main"></div>
+    
+</body>
+</html>

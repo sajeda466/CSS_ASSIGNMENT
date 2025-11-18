@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .navbar{
+            height: 50px;
+            width: 1300px;
+            padding: 15px;
+            background-image: url(https://img.freepik.com/premium-photo/abstract-dark-green-texture-wallpaper-background_781958-9946.jpg?w=2000);    
+            
+        }
+        .navbar li{
+            display: inline-block;
+            color: white;
+            font-size: 15px;
+            margin-left: 25px;
+            transform: translate(540px, -10px);
+
+        }
+        .navbar li:hover{
+            color: aqua;
+        }
+        #logo{
+            font-size: 40px;
+            transform: translate(100px, -5px);
+            font-family: lobster,cursive;        
+        }
+        #tag{
+            color: rgb(4, 63, 63); 
+            transform: translate(90px, -10px);
+        }
+
+        .content{
+            position: relative;
+            transform: translate(0px, -54px);
+            height: 500px;
+            width: 1330px;
+            color: white;
+            text-align: center;  
+            font-size: 40px; 
+            background-image: url(https://img.freepik.com/premium-photo/abstract-dark-green-texture-wallpaper-background_781958-9946.jpg?w=2000);
+        }
+        h1{
+            transform: translate(0px, 120px);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        p{
+            font-size: larger;
+            font-family: 'Courier New', Courier, monospace;
+            color: white;
+            display: inline-block;
+        }
+        .b{
+            /* position relative dene se jo uske baad vala dive he vahin tak simitrehga
+            lekin position absolute dene se ye jo he next dive ke bahar chala jaega apne container sebahar chalajaega . */
+            font-size: large;
+            position: relative; 
+            margin-top: -45px;
+        }
+        .icon{
+            font-size: small;
+        
+            color: gray;    
+        }
+        .icon :hover{
+            color: aqua;
+        }
+
+
+        
+        h2{
+            color: rgb(17, 209, 209);
+            text-align: center;
+        }
+        
+        .Features{
+            display: flex;
+            justify-content: space-around;
+            margin: 65px;
+            text-align: left;
+            gap: 150px;
+        }
+        .c{
+            color: gray;
+            font-size: small;
+        }
+        .card i{
+            color: #00c7c0;
+        
+        }
+        .card i:hover{
+            transform: scale(1.2, 1.2);
+        }
+        .heart{
+            text-align: center;
+            color: gray;
+        }
+        .heart:hover{
+            transform: scale(1.3, 1.2);
+            color: red;
+        }
+
+    
+
+    </style>
+</head>
+<body>
+<!-- HEADER (NAVBAR) -->
+<nav>
+    <div class="navbar">
+        <li id="logo">Brandi</li>
+        <li id="tag"><pre>I I'am Your tag line</pre></li>
+        <li class="nav">Home</li>
+        <li class="nav">Features</li>
+        <li class="nav">Works</li>
+        <li class="nav">Team</li>
+        <li class="nav">Contact</li>
+    </div>
+</nav>
+
+
+<!-- main content -->
+    <div class="content">
+        <h1>Meet Brandi!</h1>
+        <p class="a" style="color: #00c7c0;">/Creative </p>  <p>one page template.</p>
+        <br>
+        <div class="b"><h3>We are a team of professionals</h3></div>
+        
+
+    <div class="icon">
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-google-plus" style="color: white;"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        
+        
+        </div>
+    </div>
+    
+
+
+<!-- FOOTER -->
+<footer>
+    <h2>FEATURES</h2>
+    <div class="heart"><i class="fa-regular fa-heart"></i></div>
+
+<div class="Features">
+    <div class="card">
+    <i class="fa-regular fa-mug-hot"></i>
+    <h3>Branding</h3>
+    <p class="c">ipsum dolor sit amet consectetur adipisicing elit. Nulla consequatur quae reiciendis. Similique distinctio explicabo laborum iure, voluptas nam quidem molestias quibusdam facere iusto, ipsa voluptate ab corrupti. Vel, dolor?</p>
+</div>
+
+<div class="card">
+        <i class="fa-solid fa-pencil"></i>
+        <h3>Development</h3>
+        <p class="c">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas laudantium culpa tenetur unde rem, odio laborum odit laboriosam debitis, non aut reprehenderit optio ad! Quaerat perspiciatis debitis quis accusantium officia.</p>
+</div>
+
+<div class="card">
+        <i class="fa-solid fa-bullhorn"></i>
+        <h3>Consulting</h3>
+        <p class="c">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatum amet earum quam ex, at quidem ut expedita eum. Praesentium totam sed recusandae earum est adipisci excepturi repellat itaque explicabo blanditiis.</p>
+</div>
+    
+
+</div>
+</footer>
+</body>
+</html>

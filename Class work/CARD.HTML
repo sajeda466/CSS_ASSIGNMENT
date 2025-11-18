@@ -1,0 +1,103 @@
++<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+        
+            height: 450px;
+            width: 280px;
+            margin-top: 100px;
+            margin-left: 500px;
+            box-shadow: 0 0 12px black;
+        }
+        img{
+            margin-left: 65px;
+            margin-top: 50px;
+            height: 180px;
+        }
+        .flip-image{
+            transition: transform 0.6s;
+        }
+        .flip-image:hover{
+            transform: scaleX(-1);
+        }
+        .main1{
+        color: palevioletred;
+        font-size: large;
+        margin-left: 75px;
+        position: relative;
+        top: 30px;
+        left: 0px;
+         }
+    .main2{
+            
+            color: black;
+            margin-left: 70px;
+            margin-top: 45px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .main3{
+            padding: 6px;
+            height: 35px;
+            width: 230px;
+            margin-left: 28px;
+            background-color: aqua;
+            color: white;
+            border: none;
+        }
+        
+    .main4{
+            height: 27px;
+            width: 63px;
+            background-color: rgb(245, 97, 121);
+            color: white;
+            margin-left: 217px;
+            text-align: center;
+            font-size: large;
+        }
+        .main5{
+            height: 40px;
+            width: 279.5px;
+            background-color: black;
+            color: white;
+            position: relative;
+            bottom: 170px;
+            text-align: center;
+            opacity: 0;
+            transition: opacity 0.4s;
+            
+        }
+        .main5:hover {
+            position: relative;
+            bottom: 410px;
+            transition: 5s;
+            background-color: aqua;
+            opacity: 1;
+                
+        }
+        s{
+            color: gray;
+            margin-left: 30px;
+
+        }
+        
+        
+
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="main4">New</div>
+        <img src="/my/m1.jpg" class="flip-image" alt="">
+        <h1 class="main1">Formal Blue Shirt</h1>
+        <h3 class="main2">$45.99 <s>$69.71</s></h3>
+        <button class="main3" >ADD TO CART</button>
+         <div class="main5">QUICK VIEW</div>
+
+    </div>
+    
+</body>
+</html>
